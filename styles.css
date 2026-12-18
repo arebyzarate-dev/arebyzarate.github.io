@@ -530,7 +530,49 @@ a {
         grid-template-columns: 1fr;
         gap: 8px;
     }
+/* VISTA PREVIA - TAREA 5 (SUPABASE) */
+.auth-preview {
+    padding: 60px 0;
+    display: flex;
+    justify-content: center;
+}
 
+.auth-box {
+    background: var(--lavender);
+    padding: 45px 40px 30px;
+    border-radius: 8px;
+    max-width: 500px;
+    width: 100%;
+    border: 2px dashed var(--purple);
+    position: relative;
+}
+
+.auth-box h2 {
+    margin: 0 0 10px;
+    font: 600 2rem var(--font-display);
+    letter-spacing: -1px;
+}
+
+.auth-box p {
+    margin: 0 0 20px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.dev-badge {
+    position: absolute;
+    top: -14px;
+    left: 20px;
+    background: #f59e0b;
+    color: white;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
     .wide-photo {
         height: 170px;
     }
